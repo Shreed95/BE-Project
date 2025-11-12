@@ -1,0 +1,63 @@
+{
+  "timestamp": "2025-10-25T20:04:03.308578",
+  "dataset_path": "data/organized",
+  "checks_performed": [
+    "completeness",
+    "anomaly_detection",
+    "spatial_alignment",
+    "intensity_consistency",
+    "segmentation_quality",
+    "slice_quality"
+  ],
+  "completeness": {
+    "total_patients": 369,
+    "complete_patients": 369,
+    "incomplete_patients": [],
+    "modality_counts": {
+      "flair": 369,
+      "t1": 369,
+      "t1ce": 369,
+      "t2": 369
+    },
+    "segmentation_count": 369
+  },
+  "anomalies": {
+    "corrupted_files": 0,
+    "dimension_mismatches": 0,
+    "intensity_outliers": 204,
+    "missing_data": 0,
+    "invalid_values": 0
+  },
+  "alignment_issues": 0,
+  "intensity_cv": {
+    "flair": 31.149084300275053,
+    "t1": 22.541457127420482,
+    "t1ce": 14.757679456567963,
+    "t2": 67.05808685803251
+  },
+  "segmentation_issues": 0,
+  "slice_quality": {
+    "flair": {
+      "empty_slices": 184,
+      "low_contrast_slices": 159
+    },
+    "t1": {
+      "empty_slices": 184,
+      "low_contrast_slices": 159
+    },
+    "t1ce": {
+      "empty_slices": 184,
+      "low_contrast_slices": 158
+    },
+    "t2": {
+      "empty_slices": 184,
+      "low_contrast_slices": 159
+    }
+  },
+  "verdict": {
+    "status": "NEEDS ATTENTION",
+    "color": "red",
+    "message": "Dataset has 204 issues requiring attention.",
+    "recommendation": "Carefully review and fix issues before using dataset."
+  }
+}

@@ -1,0 +1,22 @@
+============================================================
+DATASET QUALITY ASSESSMENT SUMMARY
+============================================================
+
+Timestamp: 2025-10-25T20:04:03.308578
+Dataset: data/organized
+
+COMPLETENESS:
+  Total patients: 369
+  Complete: 369
+
+ANOMALIES:
+  corrupted_files: 0
+  dimension_mismatches: 0
+  intensity_outliers: 204
+  missing_data: 0
+  invalid_values: 0
+
+VERDICT:
+  Status: NEEDS ATTENTION
+  Message: Dataset has 204 issues requiring attention.
+  Recommendation: Carefully review and fix issues before using dataset.

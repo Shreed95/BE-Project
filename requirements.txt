@@ -1,0 +1,10 @@
+tqdm
+nibabel
+numpy
+matplotlib
+ipykernel
+torch
+scipy
+tensorboard
+scikit-image
+PyWavelets
